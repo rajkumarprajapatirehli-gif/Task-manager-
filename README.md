@@ -27,11 +27,7 @@ This project demonstrates practical backend development concepts using modern Py
 | 🔍 Filtering | Filter tasks by status and priority |
 | 🔎 Search | Search tasks using keywords |
 | 📄 Pagination | Retrieve tasks in manageable pages |
-| 🐘 PostgreSQL | Relational database integration |
 | ⚡ Async SQLAlchemy | Asynchronous database operations |
-| 🛡️ Rate Limiting | Redis-based API rate limiting |
-| 🐳 Docker | Containerized application setup |
-| 🧪 Testing | Pytest test suite with async support |
 | 📚 API Documentation | Automatic Swagger UI and ReDoc |
 
 ## 🛠️ Tech Stack
@@ -41,12 +37,8 @@ This project demonstrates practical backend development concepts using modern Py
 | Python | Backend programming language |
 | FastAPI | REST API development |
 | SQLAlchemy | ORM and database operations |
-| PostgreSQL | Database management |
-| Redis | Caching and rate limiting |
 | Pydantic | Request validation and data schemas |
 | JWT | Authentication and authorization |
-| Docker | Application containerization |
-| Pytest | Application testing |
 | Uvicorn | ASGI server |
 
 ## 🏗️ Project Architecture

@@ -4,10 +4,6 @@ A Task Management REST API built using **Python, FastAPI, PostgreSQL, SQLAlchemy
 
 ![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.111-009688?logo=fastapi)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-ORM-red)
-![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?logo=docker)
-![Pytest](https://img.shields.io/badge/Testing-Pytest-green)
 
 ---
 
